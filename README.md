@@ -63,8 +63,8 @@ Athletes and active individuals who train at home across different sports (such 
 ---
 
 ## 6. Author & Academic Details
-* **Student Name:** [Your Full Name]
-* **Student Number:** [Your UiTM Student ID]
-* **Group:** [Your Group, e.g., CS2406A]
-* **Programme Code:** [Your Programme Code, e.g., CDCS240]
+* **Student Name:** MUHAMMAD ASYRAAF IRFAN BIN MOHD NABIL
+* **Student Number:** 2025431104
+* **Group:** T5CS2703B1
+* **Programme Code:** CS270
 * **Course:** ICT602 Mobile Technology and Development (Session 20264)
